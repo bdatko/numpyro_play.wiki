@@ -3,3 +3,4 @@ Below are links to various topics I have accumulated as I play around with NumPy
 ## Contents
 * NumPyro Jupyter Notebooks
 * Jax Tutorials
+* Functional Programming in Python
