@@ -1,0 +1,24 @@
+### [Statistical Rethinking (2nd ed.) with NumPyro](https://fehiepsi.github.io/rethinking-numpyro/)
+- the bible, the instant classic
+
+### [Sigmoid Change Point Model](https://nbviewer.jupyter.org/github/andykitchen/numpyo-examples/blob/master/sigmoid-changepoint.ipynb)
+- [Github repo by Andy Kitchen](https://github.com/andykitchen/numpyo-examples)
+- [Youtube video lecture for the notebook](https://youtu.be/CecuWGpoztw)
+
+### [Bayesian Imputation](https://nbviewer.jupyter.org/github/RMichae1/PyroStudies/blob/master/Bayesian_Imputation.ipynb)
+- [Github repo by R. Michael](https://github.com/RMichae1/PyroStudies/blob/master/Bayesian_Imputation.ipynb)
+- [Medium Article for the notebook Improve Your Model with Missing Data | Imputation with NumPyro](https://towardsdatascience.com/improve-your-model-with-missing-data-imputation-with-numpyro-dcb3c3376eff)
+
+### [Bayesian Imputation for Age](https://www.kaggle.com/fehiepsi/bayesian-imputation-for-age)
+- Categorical missing values
+
+### [pyprobml](https://github.com/probml/pyprobml)
+- Several notebooks using NumPyro on various topics
+- [NumPyro Intro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/numpyro_intro.ipynb)
+- [hierarchial Bayesian neural network classifiers from PyMC3](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/bnn_hierarchical_numpyro.ipynb)
+- [Inference for the parameters of a 1d Gaussian using a non-conjugate prior](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/gaussian_param_inf_1d_numpyro.ipynb)
+- [Robust linear regression](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_divorce_numpyro.ipynb)
+- [Linear regression for predicting height from weight](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_height_weight_numpyro.ipynb)
+- [Hierarchical non-centered Bayesian Linear Regression in NumPyro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_hierarchical_non_centered_numpyro.ipynb)
+- [Hierarchical Bayesian Linear Regression in NumPyro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_hierarchical_numpyro.ipynb)
+- [Binomial logistic regression for UCB admissions](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/logreg_ucb_admissions_numpyro.ipynb)
