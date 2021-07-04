@@ -4,3 +4,4 @@ Below are links to various topics I have accumulated as I play around with NumPy
 * NumPyro Jupyter Notebooks
 * Jax Tutorials
 * Functional Programming in Python
+* batch shape and event shape
