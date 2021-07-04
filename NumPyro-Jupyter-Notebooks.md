@@ -22,3 +22,4 @@
 - [Hierarchical non-centered Bayesian Linear Regression in NumPyro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_hierarchical_non_centered_numpyro.ipynb)
 - [Hierarchical Bayesian Linear Regression in NumPyro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/linreg_hierarchical_numpyro.ipynb)
 - [Binomial logistic regression for UCB admissions](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/logreg_ucb_admissions_numpyro.ipynb)
+- [1d regression splines](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/master/notebooks/splines_numpyro.ipynb)
