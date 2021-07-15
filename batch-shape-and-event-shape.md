@@ -3,3 +3,5 @@
 ### [Shapes in distribution](https://nbviewer.jupyter.org/github/altdeep/causalML/blob/master/tutorials/1-introduction/2_intro_to_generative_ML_with_Pyro.ipynb#Shapes-in-distribution:)
 
 ### [Tensor shapes in Pyro](https://pyro.ai/examples/tensor_shapes.html#Tensor-shapes-in-Pyro)
+
+### [PyTorch layer dimensions: what size and why?](https://towardsdatascience.com/pytorch-layer-dimensions-what-sizes-should-they-be-and-why-4265a41e01fd)
