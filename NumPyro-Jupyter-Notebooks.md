@@ -15,6 +15,11 @@
 ### [pyprobml](https://github.com/probml/pyprobml)
 - Several notebooks using NumPyro on various topics
 - [NumPyro Intro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/numpyro_intro.ipynb)
+
+### [Finally! Bayesian Hierarchical Modelling at Scale](https://florianwilhelm.info/2020/10/bayesian_hierarchical_modelling_at_scale/)
+- Not a notebook, but a good blog post with code
+- Has an excellent figure of pooled and un-pooled
+- Kinda similar to [Bayesian Hierarchical Modeling](https://www.boelstad.net/post/bayesian_hierarchical_modeling/)
 - [hierarchial Bayesian neural network classifiers from PyMC3](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/bnn_hierarchical_numpyro.ipynb)
 - [Inference for the parameters of a 1d Gaussian using a non-conjugate prior](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/gaussian_param_inf_1d_numpyro.ipynb)
 - [Robust linear regression](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/linreg_divorce_numpyro.ipynb)
