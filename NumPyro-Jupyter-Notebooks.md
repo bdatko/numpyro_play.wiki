@@ -28,3 +28,7 @@
 - Not a notebook, but a good blog post with code
 - Has an excellent figure of pooled and un-pooled
 - Kinda similar to [Bayesian Hierarchical Modeling](https://www.boelstad.net/post/bayesian_hierarchical_modeling/)
+
+### [Probabilistic Programming - Pyro](https://github.com/informatics-lab/probabilistic-programming)
+- The code uses pyro, but still a good explanation
+- Source for the [medium article](https://medium.com/informatics-lab/probabilistic-programming-1535d7882dbe)
