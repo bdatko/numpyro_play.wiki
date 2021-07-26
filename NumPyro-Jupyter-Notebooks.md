@@ -22,9 +22,9 @@
 - [Hierarchical Bayesian Linear Regression in NumPyro](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/linreg_hierarchical_numpyro.ipynb)
 - [Binomial logistic regression for UCB admissions](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/logreg_ucb_admissions_numpyro.ipynb)
 - [1d regression splines](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/splines_numpyro.ipynb)
+- [hierarchial Bayesian neural network classifiers from PyMC3](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/bnn_hierarchical_numpyro.ipynb)
 
 ### [Finally! Bayesian Hierarchical Modelling at Scale](https://florianwilhelm.info/2020/10/bayesian_hierarchical_modelling_at_scale/)
 - Not a notebook, but a good blog post with code
 - Has an excellent figure of pooled and un-pooled
 - Kinda similar to [Bayesian Hierarchical Modeling](https://www.boelstad.net/post/bayesian_hierarchical_modeling/)
-- [hierarchial Bayesian neural network classifiers from PyMC3](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/bnn_hierarchical_numpyro.ipynb)
