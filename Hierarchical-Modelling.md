@@ -2,3 +2,9 @@
 - Not a notebook, but a good blog post with code
 - Has an excellent figure of pooled and un-pooled
 - Kinda similar to [Bayesian Hierarchical Modeling](https://www.boelstad.net/post/bayesian_hierarchical_modeling/)
+
+### [Bayesian Multilevel Modelling using PyStan](https://widdowquinn.github.io/Teaching-Stan-Hierarchical-Modelling/07-partial_pooling_intro.html)
+- the linked source for the excellent figure from *Finally! Bayesian Hierarchical Modelling at Scale*
+
+### [A Primer on Bayesian Multilevel Modeling using PyStan](https://mc-stan.org/users/documentation/case-studies/radon.html)
+- the true source of the excellent figure from *Bayesian Multilevel Modelling using PyStan*
