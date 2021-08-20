@@ -1,6 +1,9 @@
 ### [Statistical Rethinking (2nd ed.) with NumPyro](https://fehiepsi.github.io/rethinking-numpyro/)
 - the bible, the instant classic
 
+### [statrethink-course-in-numpyro](https://github.com/asuagar/statrethink-course-in-numpyro)
+- another repo going through Statistical Rethinking with NumPyro
+
 ### [Sigmoid Change Point Model](https://nbviewer.jupyter.org/github/andykitchen/numpyo-examples/blob/master/sigmoid-changepoint.ipynb)
 - [Github repo by Andy Kitchen](https://github.com/andykitchen/numpyo-examples)
 - [Youtube video lecture for the notebook](https://youtu.be/CecuWGpoztw)
