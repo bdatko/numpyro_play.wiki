@@ -8,3 +8,6 @@
 
 ### [A Primer on Bayesian Multilevel Modeling using PyStan](https://mc-stan.org/users/documentation/case-studies/radon.html)
 - the true source of the excellent figure from *Bayesian Multilevel Modelling using PyStan*
+
+### [Hierarchical Model radon from Gelman](https://github.com/omarfsosa/tech-talk-hierarchical-models/blob/master/numpyro_examples.ipynb)
+- notebook using Numpyro to reproduce Gelman's Radon model
