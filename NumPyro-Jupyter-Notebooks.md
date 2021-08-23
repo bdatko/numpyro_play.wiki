@@ -41,3 +41,6 @@
 
 ### [Hierarchical Model radon from Gelman](https://github.com/omarfsosa/tech-talk-hierarchical-models/blob/master/numpyro_examples.ipynb)
 - notebook using Numpyro to reproduce Gelman's Radon model
+
+### Github Dependency graph of NumPyro
+* Should look through [packages with NumPyro as a dependency](https://github.com/pyro-ppl/numpyro/network/dependents?package_id=UGFja2FnZS00MjYzODM2NzA%3D)
