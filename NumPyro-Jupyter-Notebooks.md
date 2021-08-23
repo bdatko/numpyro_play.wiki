@@ -35,3 +35,6 @@
 ### [Probabilistic Programming - Pyro](https://github.com/informatics-lab/probabilistic-programming)
 - The code uses pyro, but still a good explanation
 - Source for the [medium article](https://medium.com/informatics-lab/probabilistic-programming-1535d7882dbe)
+
+### [Hierarchical Model radon from Gelman](https://github.com/omarfsosa/tech-talk-hierarchical-models/blob/master/numpyro_examples.ipynb)
+- notebook using Numpyro to reproduce Gelman's Radon model
