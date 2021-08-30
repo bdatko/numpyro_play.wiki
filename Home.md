@@ -8,3 +8,4 @@ Below are links to various topics I have accumulated as I play around with NumPy
 * [Probabilistic Programming Pyro and NumPyro](https://github.com/bdatko/numpyro_play/wiki/Probabilistic-Programming-Pyro-and-NumPyro)
 * [Hierarchical Modelling](https://github.com/bdatko/numpyro_play/wiki/Hierarchical-Modelling)
 * [Hamiltonian Monte Carlo and MCMC](https://github.com/bdatko/numpyro_play/wiki/Hamiltonian-Monte-Carlo-and-MCMC)
+* [NumPyro Logistic Regression](https://github.com/bdatko/numpyro_play/wiki/NumPyro-Logistic-Regression)
