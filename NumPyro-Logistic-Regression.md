@@ -7,3 +7,6 @@
 
 # [Composable Effects for Flexible and AcceleratedProbabilistic Programming in NumPyro](https://openreview.net/pdf?id=H1g1niFhIB)
 - another example of the model
+
+# [Binomial logistic regression for UCB admissions](https://nbviewer.jupyter.org/github/probml/pyprobml/blob/testdesktop/notebooks/logreg_ucb_admissions_numpyro.ipynb)
+- from [pyprobml](https://github.com/probml/pyprobml)
