@@ -17,3 +17,4 @@
 
 ### [GLM: Hierarchical Linear Regression - Posterior Predictive Check - RMSD](https://discourse.pymc.io/t/glm-hierarchical-linear-regression-posterior-predictive-check-rmsd/5668)
 - mentions the RMSD metrics used for model selection from the original post
+- Google search: Posterior Predictive Check Root Mean Square Deviation
