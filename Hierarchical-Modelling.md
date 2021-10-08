@@ -11,3 +11,9 @@
 
 ### [Hierarchical Model radon from Gelman](https://github.com/omarfsosa/tech-talk-hierarchical-models/blob/master/numpyro_examples.ipynb)
 - notebook using Numpyro to reproduce Gelman's Radon model
+
+### [A Primer on Bayesian Methods for Multilevel Modeling](https://docs.pymc.io/en/stable/pymc-examples/examples/case_studies/multilevel_modeling.html?highlight=bayesian%20multilevel%20modeling)
+- PyMC3 notebook of Multilevel Modeling from Gelman's Radon
+
+### [GLM: Hierarchical Linear Regression - Posterior Predictive Check - RMSD](https://discourse.pymc.io/t/glm-hierarchical-linear-regression-posterior-predictive-check-rmsd/5668)
+- mentions the RMSD metrics used for model selection from the original post
